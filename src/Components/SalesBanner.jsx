@@ -1,5 +1,6 @@
 import React from 'react'
-import saleBanner from '../assets/saleBanner.png'
+import saleBanner from "../assets/SaleBanner.png";
+
 import { useNavigate } from 'react-router-dom'
 
 const SalesBanner = () => {
